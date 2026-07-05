@@ -1,0 +1,124 @@
+*{
+    margin:0;
+    padding: 0;
+    box-sizing:border-box;
+}
+body{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background-image:url("Image/bg-image.jpg");
+    
+    background-size:cover;
+    background-position:center;
+}
+
+.container{
+    width: 550px;
+    padding: 30px;
+    border-radius: 25px;
+    background: rgba(255,255,255,0.15);
+    -webkit-backdrop-filter: blur(15px);
+    backdrop-filter: blur(15px);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+}
+
+h1{
+    text-align:center;
+    color:black;
+    margin-bottom:20px;
+}
+
+.input-box{
+    display:flex;
+    gap:10px;
+}
+
+input{
+    flex:1;
+    padding:15px;
+    border:none;
+    border-radius:12px;
+    outline:none;
+    font-size:16px;
+}
+
+#addBtn{
+    padding:12px;
+
+    border:none;
+
+    border-radius:10px;
+
+    background:#00c896;
+
+    color:white;
+
+    cursor:pointer;
+    margin-left:5px;
+    font-weight:bold;
+    
+}
+
+
+li{
+    display:flex;
+    align-items:center;
+    gap:12px;
+    padding:15px;
+    margin:12px 0;
+    border-radius:15px;
+    background:rgba(255,255,255,0.15);
+    transition:0.3s ease;
+}
+
+li:hover{
+    transform:translateY(-2px);
+}
+
+.completed span:nth-child(2){
+    text-decoration: line-through;
+    color: gray;
+}
+
+span{
+    cursor:pointer;
+    font-size:20px;
+}
+
+button{
+    border:none;
+    padding:8px 14px;
+    border-radius:10px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    transform:scale(1.05);
+}
+
+.edit-btn{
+    background:#ffc107;
+}
+
+.delete-btn{
+    background:#ff4d6d;
+    color:white;
+}
+
+buttonContainer{
+    display:flex;
+    gap:8px;
+}
+
+.task-text{
+    flex:1;
+}
+
+.tick-btn{
+    cursor:pointer;
+    font-size:22px;
+}
+
